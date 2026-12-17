@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: favela-real
+    runtime: docker
+    plan: free
+    autoDeployTrigger: commit

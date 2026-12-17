@@ -1,0 +1,7 @@
+; Servidor de salas do Favela Real 3D (roda sem janela, so rede)
+config_version=5
+
+[application]
+
+config/name="Servidor Favela Real"
+config/features=PackedStringArray("4.4")
